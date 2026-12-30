@@ -8,11 +8,12 @@ reads the word and decides what kind of creature it is. The creature hatches,
 its card comes out of the printer, and it fights its way up a ladder of three
 champions. Whoever you leave on a seat is what the next visitor has to beat.
 
-![The stand: a laptop showing the title screen, the receipt printer with a result slip coming out, the Raspberry Pi in front of it, and the cardboard ladder board behind](docs/img/stand.jpg)
+![The stand: a cardboard board titled THE LADDER with a printed card pinned in each of its three frames, a laptop showing the game, the receipt printer with a slip coming out, the Raspberry Pi in front of it, and two result slips on the table](docs/img/stand.jpg)
 
 *The stand. The Raspberry Pi (front right) runs the game and the model, the
 printer gives every visitor a card, a laptop is the screen, and the three
-champions' cards are pinned to the board behind.*
+champions' cards are pinned to the board on the left. The two slips on the
+table are the results of a run that took first place and a run that lost.*
 
 ![The title screen](docs/img/title.png)
 
